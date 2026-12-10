@@ -1,7 +1,24 @@
-# game X\O fun game
+# game sanke fun game
 # rules:
-# 1  two-player game on a 3×3 grid 
-# 2 a two-player game on a 3×3 grid where you take turns placing X and O marks to get three in a row horizontally, vertically, or diagonally
-# (image)https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Tic_tac_toe.svg/1280px-Tic_tac_toe.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail
+# Control the snake using the arrow keys (⬆️⬇️⬅️➡️).
 
-    
+    Move the snake around the game area to collect food.
+
+    Each time the snake eats food, its length increases.
+
+    Earn points for every food item collected.
+
+    Avoid hitting the walls.
+
+    Do not let the snake hit its own body.
+
+    The game ends when the snake hits a wall or itself.
+
+    Try to achieve the highest possible score.
+
+    The snake moves faster as it grows longer (if enabled).
+
+    Press the restart button to play again.
+
+<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/76c75bda-41c5-4aa3-b9fb-68a887e53aa8" />
+
