@@ -1,2 +1,2 @@
-# student-management
-manageing time and space
+# game
+X\O fun game
